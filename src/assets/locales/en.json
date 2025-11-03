@@ -1,0 +1,41 @@
+{
+  "home_title": "Home",
+  "login_button": "Login",
+  "welcome_text": "Welcome!",
+  "select_language":"Select Language",
+  "login":"Login",
+  "email":"Email",
+  "password":"Password",
+  "forgot_password":"Forgot Password?",
+  "create_new_account":"Create New Account",
+  "first_name":"First Name",
+  "last_name":"Last Name",
+  "phone":"Phone",
+  "confrim_password":"Confirm Password",
+  "select_user_type":"Select User Type",
+  "select_specialization":"Select Specialization",
+  "continue":"Continue",
+  "select_a_doctor":"Select a Doctor",
+  "continue_with":"Continue with",
+  "select_time":"Select Time",
+  "select_date":"Select Date",
+  "book_appointment":"Book Appointment",
+  "fee":"Fee",
+  "address":"Address",
+  "appointment_details":"Appointment Details",
+  "Doctor":"Doctor",
+  "date_time":"Date&Time",
+  "status":"Status",
+  "prescription":"Prescription",
+  "close":"Close",
+   "home":"Home",
+   "appointments":"Appointments",
+   "profile":"Profile",
+   "change_password":"Change Password",
+   "logout":"Logout",
+   "delete_my_account":"Delete My Account"
+
+  
+
+
+}
